@@ -1,0 +1,22 @@
+1. npm create vite
+2. npm install / npm i
+3. npm run dev
+4. rafce 
+5. Simple React Snippets
+6. ES7 React/Redux/GraphQL/React-Native snippets
+
+
+
+
+
+
+
+
+
+Githup Upload code 
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/AdarshNiraj/react-yt.git
+git push -u origin main
